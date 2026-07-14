@@ -1,2 +1,45 @@
-<div id="root"></div>
-<script type="module" src="/src/main.tsx"></script>
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمال Web3</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; background-color: #f4f4f9; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); display: inline-block; }
+        .balance { font-size: 24px; color: #4CAF50; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>محفظة مؤسس الإيثريوم</h2>
+        <p>الرصيد الحالي:</p>
+        <p class="balance"><span id="eth-balance">جاري التحميل... ⏳</span> ETH</p>
+    </div>
+
+    <script>
+        // دمج البيانات من الخادم الخاص بك إلى الواجهة
+        async function fetchBalance() {
+            try {
+                // نطلب البيانات من الخادم الذي برمجناه
+                const response = await fetch("http://localhost:3000/api/balance");
+                const data = await response.json();
+                
+                if (data.success) {
+                    // إذا نجحنا، نغير النص إلى الرصيد الفعلي
+                    document.getElementById("eth-balance").innerText = parseFloat(data.balance).toFixed(4);
+                } else {
+                    document.getElementById("eth-balance").innerText = "❌ حدث خطأ";
+                }
+            } catch (error) {
+                document.getElementById("eth-balance").innerText = "🔌 الخادم مغلق";
+            }
+        }
+
+        // تشغيل الدالة فور فتح الصفحة
+        fetchBalance();
+    </script>
+
+</body>
+</html>
