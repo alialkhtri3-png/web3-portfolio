@@ -7,7 +7,7 @@ declare global {
 }
 
 export default function App() {
-  const [wallet, setWallet] = useState(null);
+  const [wallet, setWallet] = useState<string | null>(null);
 
   const connectWallet = async () => {
     if (!window.ethereum) {
