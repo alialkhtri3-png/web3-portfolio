@@ -120,7 +120,141 @@ Created by Ali · Verified via Git history and tags
 **إصدار الصيانة:** `v1.0.1`  
 **رخصة:** MIT  
 **حالة المستودع:** نظيف وموثق  
-**الغرض:** معرض أعمال / إثبات إنجاز  
+**الغرض:** معرض أعمال / إثبات إنجاز  🪪 بطاقة تعريف المشروع
+
+Sovereign Identity Engine V12.1.1
+
+Web3 Decentralized Identity & Reputation Intelligence Platform
+
+اسم المشروع:
+Sovereign Identity Engine
+
+الإصدار الحالي:
+V12.1.1 Production Release
+
+المطور:
+Ali Alkhtri
+
+المستودع الرسمي:
+web3-identity-did-verifiable-credentials-blockchain-ethereum-base
+
+حالة المشروع:
+🟢 Production Ready
+🟢 Open Source
+🟢 GitHub Release Published
+
+---
+
+نبذة عن المشروع
+
+Sovereign Identity Engine هو محرك هوية لامركزي (SSI) مبني على تقنيات Web3، يهدف إلى تحليل وبناء هوية رقمية موثوقة عبر الشبكات اللامركزية باستخدام بيانات البلوكشين، التوقيعات الرقمية، تحليل السلوك، وسمعة المحافظ.
+
+---
+
+المكونات الرئيسية
+
+🔐 Identity Layer
+
+- Wallet Identity Analysis
+- Digital Identity Scoring
+- Reputation Engine
+- Identity Profile Generation
+
+📜 Credential Layer
+
+- Verifiable Credentials
+- Passport Module
+- Credential Management
+
+⛓ Blockchain Intelligence
+
+- Base Network Scanner
+- On-chain Activity Analysis
+- Token Intelligence
+- Transaction Monitoring
+
+🧠 AI & Graph Intelligence
+
+- Wallet Relationship Graph
+- Connection Analysis
+- Sybil Detection
+- Risk Assessment
+
+🛠 Developer Tools
+
+- Chain CLI Lightweight Base RPC Tool
+- API Integration Layer
+- Identity Testing Environment
+
+---
+
+API Status
+
+الحالة:
+
+ONLINE
+
+الخادم:
+
+Sovereign Identity Engine V12.1.1 Production
+
+الوحدات:
+
+Passport
+Credential
+Intelligence
+Graph
+IdentityScore
+ReputationEngine
+BaseLogScanner
+WalletAge
+ActivityAnalyzer
+TokenScanner
+GraphBuilder
+SybilDetector
+
+---
+
+التقنيات المستخدمة
+
+- Node.js
+- JavaScript / ES Modules
+- SQL.js
+- Ethereum Compatible Networks
+- Base Blockchain
+- RPC Infrastructure
+- GitHub CI Workflow
+
+---
+
+أهداف المشروع
+
+- إنشاء هوية رقمية سيادية للمستخدمين
+- تقييم الثقة على الشبكات اللامركزية
+- مكافحة Sybil Attacks
+- بناء طبقة سمعة Web3
+- دعم تطبيقات DID وVerifiable Credentials
+
+---
+
+الإصدار
+
+V12.1.1 Production Release
+
+يتضمن:
+✅ Identity Engine Production
+✅ Database Test Suite
+✅ Chain CLI Base RPC Tool
+✅ GitHub Official Release
+✅ Stable API Backend
+
+---
+
+الرؤية
+
+بناء بنية تحتية لهوية رقمية موثوقة تربط بين الإنسان، المحفظة، والبيانات اللامركزية بطريقة آمنة وقابلة للتحقق.
+
+Sovereign Identity Engine — Trust Layer for Web3
 
 **المعاينة المباشرة (الإنتاج):** [https://my-project-3djdd6r9t-alialkhtri-s-projects.vercel.app](https://my-project-3djdd6r9t-alialkhtri-s-projects.vercel.app)  
 **الرابط المختصر:** [https://my-project-ashy-five-88.vercel.app](https://my-project-ashy-five-88.vercel.app)
